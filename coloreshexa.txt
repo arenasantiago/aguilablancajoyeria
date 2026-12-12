@@ -1,0 +1,35 @@
+#17191C
+
+Negro grafito
+
+Fondos oscuros, navegación y footer.
+
+#F7F6F2
+
+Blanco perla
+
+Fondo principal y espacios limpios.
+
+#C7CBD0
+
+Plata metálica
+
+Detalles, iconos y elementos de marca.
+
+#555B61
+
+Gris acero
+
+Textos secundarios y componentes.
+
+#B7A18A
+
+Champagne
+
+Acentos exclusivos y detalles puntuales.
+
+#E8EEF1
+
+Plata hielo
+
+Fondos suaves y tarjetas destacadas.

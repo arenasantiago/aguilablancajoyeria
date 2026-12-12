@@ -1,0 +1,22 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: aguila_blanca_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-aguila_user}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-CAMBIAR_PASSWORD_SEGURA}
+      POSTGRES_DB: ${POSTGRES_DB:-aguila_blanca}
+      TZ: America/Bogota
+    ports:
+      - "5432:5432"
+    volumes:
+      - aguila_pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-aguila_user} -d ${POSTGRES_DB:-aguila_blanca}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  aguila_pg_data:
